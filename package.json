@@ -1,0 +1,23 @@
+{
+  "name": "nia-2025-wrapped",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun --hot index.ts",
+    "preview": "bun index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "vite": "^7.3.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^2.0.56",
+    "ai": "^5.0.113",
+    "kaplay": "^3001.0.19",
+    "zod": "^4.2.0"
+  }
+}
